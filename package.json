@@ -37,7 +37,7 @@
     "allure-playwright": "^3.15.0",
     "dotenv": "^18.0.10",
     "eslint": "^10.15.0",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-playwright": "^2.12.2",
     "eslint-plugin-prettier": "^5.5.7",
     "harperdb": "^4.7.42",
